@@ -185,7 +185,7 @@ public class Main{
         Double valeur;
         String matricule ,matiere;
         System.out.println("**** ajouter Notes *****");
-        System.out.print("Matricule : ");
+        System.out.print("Matricule: ");
         matricule = sc.nextLine();
         Etudiant e = rechercherParMatricule(matricule);
         if (e==null){
